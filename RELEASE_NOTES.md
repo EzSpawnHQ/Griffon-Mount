@@ -1,8 +1,9 @@
-Early test version for Conan Exiles Enhanced. Single-player only.
+Early test version for Conan Exiles Enhanced.
 
-New in 1.1.31 (not yet play tested):
+New in 1.2.0 (**not play tested yet**):
 
-- A griffon that follows you now attacks. One you placed before this version may stay passive; place a new one.
-- New item icons and names.
-- Gold eggs in the nest.
-- The baby griffon can be placed again.
+- **Multiplayer.** Riding, flying, climbing, attacks, carrying, stamina, wild griffons and nests are built to work on a dedicated server.
+- A wild pair hunts whichever connected player is near its nest. A logged-out player's body is left alone.
+- The server and every player need the same version.
+
+If something breaks, 1.1.31 is still under Releases.

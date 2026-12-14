@@ -4,7 +4,7 @@ A griffon you can ride and fly in **Conan Exiles Enhanced**.
 
 ![Griffon Mount](preview.png)
 
-**Early test version. Single-player only for now.**
+**Early test version. Works in single-player; dedicated server support is new and not play tested yet.**
 
 ## What it does
 
@@ -17,7 +17,7 @@ A griffon you can ride and fly in **Conan Exiles Enhanced**.
 ## Install
 
 1. Download `QmanMods.pak`.
-2. Put it in `Conan Exiles\ConanSandbox\Mods`.
+2. Put it in `Conan Exiles\ConanSandbox\Mods`. On a server, the server and every player need the same file.
 3. Turn the mod on in your mod list and restart the game.
 
 ## Get one (admin commands)
