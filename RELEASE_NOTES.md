@@ -1,9 +1,8 @@
 Early test version for Conan Exiles Enhanced.
 
-New in 1.2.0 (**not play tested yet**):
+New in 1.2.1 (**not play tested yet**):
 
-- **Multiplayer.** Riding, flying, climbing, attacks, carrying, stamina, wild griffons and nests are built to work on a dedicated server.
-- A wild pair hunts whichever connected player is near its nest. A logged-out player's body is left alone.
+- **Wild nests on the Exiled Lands.** Three nests with eggs and a guarding pair now appear by themselves when a player comes near.
 - The server and every player need the same version.
 
-If something breaks, 1.1.31 is still under Releases.
+If something breaks, 1.2.0 is still under Releases.

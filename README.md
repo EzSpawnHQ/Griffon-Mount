@@ -13,6 +13,7 @@ A griffon you can ride and fly in **Conan Exiles Enhanced**.
 - Attack with claws, beak and a wing gust.
 - Fights for you when it follows you (new, not yet play tested).
 - Find griffon nests guarded by a wild pair, take an egg, hatch it and raise the baby.
+- Three wild nests on the Exiled Lands appear when you come near (new, not yet play tested).
 
 ## Install
 
