@@ -1,8 +1,8 @@
 Early test version for Conan Exiles Enhanced.
 
-New in 1.2.1 (**not play tested yet**):
+New in 1.2.2:
 
-- **Wild nests on the Exiled Lands.** Three nests with eggs and a guarding pair now appear by themselves when a player comes near.
+- **Fixed on dedicated servers:** the wild male griffon froze in the air until a player came close. Conan's server put it to sleep; griffons now stay awake.
 - The server and every player need the same version.
 
-If something breaks, 1.2.0 is still under Releases.
+If something breaks, 1.2.1 is still under Releases.
