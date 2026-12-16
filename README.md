@@ -52,6 +52,6 @@ Hitting the ground too fast hurts. Weapons are put away while you ride.
 
 1. Press E on an egg in a nest. The parents get angry.
 2. Put the egg in a Compost Heap. It hatches in about 15 minutes.
-3. Take the baby out and place it like any pet. It grows over 8 hours while it follows you and is fed meat.
+3. Take the baby out and place it like any pet. It grows as it levels up, and is full size and rideable at level 20.
 
 A baby left in your bag rots in about 2 days.
