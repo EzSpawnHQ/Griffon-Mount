@@ -1,10 +1,9 @@
 Early test version for Conan Exiles Enhanced.
 
-New in 1.2.3:
+New in 1.2.4:
 
-- **Wild nests rebuilt like Conan's turtle nests.** A real nest on the ground with three gold eggs in it. Press E on an egg to take it, and the griffon pair attacks you.
-- Fixes the floating eggs and the eggs you could not take on dedicated servers.
-- Eggs come back by themselves after 4 to 12 hours.
+- **Each baby griffon is male or female, 50/50.** The roll happens once, when the baby first appears, and is saved with its growth, so it stays the same after a restart.
+- Males have the male colours, and every player on the server sees the same colours.
 - The server and every player need the same version.
 
-If something breaks, 1.2.2 is still under Releases.
+If something breaks, 1.2.3 is still under Releases.
