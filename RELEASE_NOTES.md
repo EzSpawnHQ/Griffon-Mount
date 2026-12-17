@@ -1,9 +1,11 @@
 Early test version for Conan Exiles Enhanced.
 
-New in 1.2.10:
+New in 1.2.11:
 
-- **Pet griffons go to their attack target.** Press E on a target and the griffon (baby or grown) walks to it and attacks. Before, it stood where it was.
-- If the target ends up more than 40 m from you, the griffon drops it and comes back. Walk away to call it off.
+- **Griffons die properly.** A killed griffon now falls as a ragdoll on its own bones. Before, it had no proper death.
+- **Harvest the body** for Exotic Flesh and Feathers, plus thick hide, and sometimes bone or a perfect cut of meat.
+- **Babies are really 50/50 male or female now.** Before, they were almost always female. Babies you already have keep their sex.
+- **Pet griffons have the Behaviour panel** (combat tactic, following, guarding), like other pets.
 - The server and every player need the same version.
 
-If something breaks, 1.2.9 is still under Releases.
+If something breaks, 1.2.10 is still under Releases.
