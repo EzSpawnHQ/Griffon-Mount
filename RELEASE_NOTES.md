@@ -1,9 +1,11 @@
 Early test version for Conan Exiles Enhanced.
 
-1.2.13 is 1.2.10 again:
+New in 1.2.14 (built on 1.2.10, like 1.2.13):
 
-- **Griffons are visible again.** 1.2.11 and 1.2.12 made griffons invisible on servers, so this goes back to 1.2.10 while that is fixed.
-- The ragdoll death, harvesting the body, the 50/50 baby fix and the pet Behaviour panel are out for now. They come back in a later version.
-- Babies keep their sex and their growth.
+- **Pet griffons have the Behaviour panel** (combat tactic, following, guarding), like other pets.
+- **Pets go around trees and rocks** when you send them to attack, instead of getting stuck.
+- **Pets get close enough to hit.** Before, they swung from too far away and most hits missed.
 
-The server and every player need the same version.
+Not back yet: the ragdoll death, harvesting the body, and the fair 50/50 baby sex roll. They return one at a time.
+
+The server and every player need the same version. If something breaks, 1.2.13 is still under Releases.
