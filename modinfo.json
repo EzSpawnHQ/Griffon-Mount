@@ -1,20 +1,23 @@
 {
-    "name": "Griffon Mount",
-    "description": "A griffon mount you can ride and fly. Jump from the ground, press Jump again in the air to take off, then press it to flap. Hold Shift to fly faster. Hold right mouse while flying to dive, and let go to turn the drop into speed. Hit the ground too fast and it hurts. To climb, fly straight at a steep wall (or jump at it and hold W), then move with WASD. Jump kicks off the wall. Middle mouse attacks. On the ground, left click swipes or bites and right click blasts enemies back with the wings. Weapons are put away while riding. Scroll to zoom the camera while riding. Works in single-player and on dedicated servers (multiplayer is new and barely tested). Three wild nests sit on the Exiled Lands and appear when a player comes near: press E on a gold egg to take it, and the griffon pair attacks. Admin: SpawnItem 91790002 1 (saddled griffon). Egg system, untested: SpawnItem 91790007 1 places a griffon nest (wild pair spawns with it, press E on an egg to take it, the pair gets angry); SpawnItem 91790003 1 is an egg (hatch it in a Compost Heap); SpawnItem 91790004 1 is a baby griffon (place it like a pet; it grows over 8 hours while it follows you and is fed meat; each baby is male or female, 50/50). Early test version.",
-    "changeNote": "Three griffon nests with eggs and a guarding pair now appear on the Exiled Lands by themselves.",
-    "author": "",
-    "authorUrl": "",
-    "versionMajor": 1,
-    "versionMinor": 2,
-    "versionBuild": 18,
-    "bRequiresLoadOnStartup": false,
-    "steamPublishedFileId": "",
-    "steamTestLivePublishedFileId": "",
-    "steamWorkshopFileIds": {},
-    "steamVisibility": 2,
-    "folderName": "QmanMods",
-    "devkitRevisionNumber": 1002,
-    "devkitSnapshotId": 0,
-    "minimumVersion": "Enhanced",
-    "requestedHttpOrigins": []
+	"name": "Griffon Mount",
+	"description": "[h1]Griffon Mount[/h1]\r\n[b]Steal an egg. Raise a griffon. Own the sky.[/b]\r\n\r\nHalf eagle, half lion, and all yours. Ride it across the Exiled Lands, then take off, dive from the clouds, climb cliffs and tear into anything that gets in your way.\r\n\r\n[h2]How to get one[/h2]\r\nThree wild griffon nests are hidden on the Exiled Lands, each guarded by a mated pair. Get close, press [b]E[/b] on a gold egg and grab it.\r\n\r\nThen run, because the parents [i]will[/i] come for you.\r\n\r\n[h2]Raise it[/h2]\r\n[olist]\r\n[*]Put the egg in a [b]Compost Heap[/b]. It hatches in about 15 minutes.\r\n[*]Take the baby out and place it like any pet. Don't leave it in your bag, or it rots in about 2 days.\r\n[*]Keep it with you. It grows as it levels up.\r\n[*]At [b]level 20[/b] it's full size. Saddle up and ride, and it fights beside you.\r\n[/olist]\r\nEvery baby is a boy or a girl, with its own colours.\r\n\r\n[h2]Controls[/h2]\r\n[table]\r\n[tr][td][b]Take off[/b][/td][td]Jump, then Jump again in the air[/td][/tr]\r\n[tr][td][b]Flap[/b][/td][td]Jump while flying[/td][/tr]\r\n[tr][td][b]Fly faster[/b][/td][td]Hold Shift[/td][/tr]\r\n[tr][td][b]Dive[/b][/td][td]Hold right mouse, let go to turn the drop into speed[/td][/tr]\r\n[tr][td][b]Climb[/b][/td][td]Fly into a cliff, move with WASD, Jump to kick off[/td][/tr]\r\n[tr][td][b]Claws and beak[/b][/td][td]Left click[/td][/tr]\r\n[tr][td][b]Wing blast[/b][/td][td]Right click[/td][/tr]\r\n[tr][td][b]Strike from the air[/b][/td][td]Middle mouse[/td][/tr]\r\n[tr][td][b]Zoom / first person[/b][/td][td]Mouse wheel[/td][/tr]\r\n[/table]\r\nLand too hard and it hurts!\r\n\r\n[h2]Enjoy[/h2]\r\nThis is an early version, so tell us what breaks in the comments. Works in single player and on servers (everyone needs the mod).\r\n\r\n[i]Admins:[/i] [b]SpawnItem 91790002 1[/b] gives you a saddled griffon right away.\r\n\r\n[hr][/hr]\r\n[b]Made by [url=https://ezspawn.com]EzSpawn[/url].[/b] We're building game server hosting that runs itself. Tell it the server you want in plain words, and it sets it up, adds your mods and keeps it running. Conan Exiles is on the way. Come see at [url=https://ezspawn.com]ezspawn.com[/url].\r\n",
+	"changeNote": "Three griffon nests with eggs and a guarding pair now appear on the Exiled Lands by themselves.",
+	"author": "",
+	"authorUrl": "",
+	"versionMajor": 1,
+	"versionMinor": 2,
+	"versionBuild": 19,
+	"bRequiresLoadOnStartup": false,
+	"steamPublishedFileId": "",
+	"steamTestLivePublishedFileId": "",
+	"steamWorkshopFileIds":
+	{
+		"mainClient": "3858420778"
+	},
+	"steamVisibility": 1,
+	"folderName": "QmanMods",
+	"devkitRevisionNumber": 1002,
+	"devkitSnapshotId": 0,
+	"minimumVersion": "Enhanced",
+	"requestedHttpOrigins": []
 }
